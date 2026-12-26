@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wrakowska610-arch.github.io/myunifinder/sitemap.xml
